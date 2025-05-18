@@ -1,3 +1,2 @@
-Hola esto es un ejemplo 
-
-![image](https://github.com/user-attachments/assets/b3613104-ea03-4b77-b444-c7582516b035)
+Lectura: The Big Book of MLOps 
+[2023-10-EB-Big-Book-of-MLOps-2nd-Edition.pdf](https://github.com/user-attachments/files/20275582/2023-10-EB-Big-Book-of-MLOps-2nd-Edition.pdf)
