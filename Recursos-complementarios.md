@@ -1,2 +1,2 @@
-Lectura: The Big Book of MLOps 
+Lectura #1: Databricks | The Big Book of MLOps 
 [2023-10-EB-Big-Book-of-MLOps-2nd-Edition.pdf](https://github.com/user-attachments/files/20275582/2023-10-EB-Big-Book-of-MLOps-2nd-Edition.pdf)
