@@ -1,3 +1,8 @@
+# Novedades
+GitHub: Autenticación con usuario y contraseña + 2FA
+
+Es obligatorio para la mayoría de los usuarios que contribuyen código en GitHub.com. La autenticación en dos pasos (2FA) puede hacerse con aplicaciones TOTP, mensajes SMS, GitHub Mobile, llaves físicas (WebAuthn) y ahora también con passkeys.
+
 # Lecturas
 Lectura #1: Hidden Technical Debt in Machine Learning Systems
 https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf
