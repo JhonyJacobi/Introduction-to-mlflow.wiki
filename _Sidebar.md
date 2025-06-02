@@ -11,5 +11,11 @@ Lectura #2: Databricks | The Big Book of MLOps
 [2023-10-EB-Big-Book-of-MLOps-2nd-Edition.pdf](https://github.com/user-attachments/files/20275582/2023-10-EB-Big-Book-of-MLOps-2nd-Edition.pdf)
 
 # Libros
-Libro #1: Andriy Burkov | Machine Learning Engineering
+Libro #1: Machine Learning Engineering | Andriy Burkov
 https://www.mlebook.com/wiki/doku.php
+
+Libro #2: Machine Learning System Design | [Arseny Kravchenko][Valerii Babushkin]
+https://learning.oreilly.com/library/view/machine-learning-system/9781633438750/
+
+Libro #3: Designing Machine Learning Systems | Chip Huyen
+[Designing Machine Learning Systems (2022) Chip Huyen.pdf](https://github.com/user-attachments/files/20559953/Designing.Machine.Learning.Systems.2022.Chip.Huyen.pdf)
