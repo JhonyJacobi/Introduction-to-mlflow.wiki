@@ -1,2 +1,3 @@
 # ¡Bienvenidos al mundo de MLFlow!
-![image](https://github.com/user-attachments/assets/54303ad8-9cee-4540-b75d-6bb58c336d68)
+![image](https://github.com/user-attachments/assets/5781daae-86e5-45b7-af5a-2a3241e86651)
+
